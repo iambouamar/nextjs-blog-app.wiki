@@ -1,1 +1,1 @@
-This is a footer for the Home page
+_**This is a footer**_
